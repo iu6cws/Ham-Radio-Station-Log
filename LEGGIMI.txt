@@ -1,0 +1,43 @@
+LOG DI STAZIONE — versione nativa Swift per Mac (IU6CWS)
+=========================================================
+
+COME COMPILARLA
+1. Se non l'hai già fatto, apri il Terminale e installa gli strumenti di Apple:
+       xcode-select --install
+   (basta una volta; Xcode completo non serve)
+2. Nel Terminale entra in questa cartella, per esempio:
+       cd ~/Downloads/LogDiStazione-Swift
+3. Compila:
+       ./compila.sh
+   (per un'app che va anche sui Mac Intel:  ./compila.sh universale)
+4. Trovi "Log di Stazione.app" nella cartella build: trascinala in Applicazioni.
+
+Al primo avvio macOS chiede il permesso di leggere la cartella Documenti:
+rispondi OK. Il log di MacLoggerDX viene solo letto, mai modificato.
+
+COSA C'È DI NUOVO RISPETTO ALLA VERSIONE PYTHON
+- App nativa: non serve Python, niente server locale, finestra propria nel Dock.
+- Menu del Mac in italiano e in inglese (menu Vista › Lingua, o IT/EN in alto).
+- Stampa già impostata su A4 orizzontale senza margini; dalla finestra di
+  stampa puoi salvare in PDF.
+- Scorciatoie: ⌘P stampa, ⌘, impostazioni, ⌘F cerca nominativo, ⌘R ricarica,
+  ⌘[ e ⌘] foglio precedente/successivo, ⌥⌘[ e ⌥⌘] primo/ultimo foglio.
+- Usa lo stesso file di impostazioni della versione Python.
+
+LOG DA QRZ.com
+In Impostazioni › "Leggi il log da" scegli "QRZ.com Logbook (API key)" e incolla
+la chiave (QRZ.com › Logbook › Settings › API Access Key). Il download del log
+da QRZ richiede un abbonamento QRZ. Il log viene solo letto, mai modificato.
+I QSO nuovi arrivano ogni 2 minuti; tutto il log (conferme QSL) ogni 30 minuti
+o con ⌘R. Una copia locale fa comparire subito il registro all'avvio.
+
+
+HOW TO BUILD (English)
+1. Install Apple's command line tools once:   xcode-select --install
+2. In Terminal, cd into this folder.
+3. Run:   ./compila.sh        (or  ./compila.sh universal  for Intel too)
+4. Drag build/"Log di Stazione.app" to Applications.
+On first launch allow access to the Documents folder. The MacLoggerDX log is
+read-only, never modified. Language: View › Language, or the IT/EN selector.
+QRZ.com: Settings › "Read log from" › QRZ.com Logbook, then paste your API key
+(requires a QRZ subscription).

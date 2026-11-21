@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Log di Stazione</string>
+	<key>CFBundleDisplayName</key><string>Log di Stazione</string>
+	<key>CFBundleIdentifier</key><string>it.iu6cws.logstazione</string>
+	<key>CFBundleVersion</key><string>2.0</string>
+	<key>CFBundleShortVersionString</key><string>2.0</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleExecutable</key><string>LogStazione</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundleDevelopmentRegion</key><string>it</string>
+	<key>CFBundleLocalizations</key><array><string>it</string><string>en</string></array>
+	<key>LSMinimumSystemVersion</key><string>11.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSDocumentsFolderUsageDescription</key><string>Log di Stazione legge (senza modificarlo) il log di MacLoggerDX nella cartella Documenti. / Log di Stazione reads (never modifies) the MacLoggerDX log in your Documents folder.</string>
+	<key>NSHumanReadableCopyright</key><string>IU6CWS</string>
+</dict>
+</plist>
