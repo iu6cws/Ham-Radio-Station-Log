@@ -2,6 +2,8 @@
 
 # Log di Stazione
 
+▶️ **Video:** [Log di Stazione on YouTube](https://youtu.be/dw58PLb9cbc)
+
 **A native macOS station logbook that looks like a paper log.**
 
 Log di Stazione ("station log" in Italian) shows your amateur radio QSOs laid out like a classic paper station logbook: ruled sheets, handwritten-style entries, punched holes and a signature line. It fills itself in automatically from your logging software and prints clean A4 landscape sheets, or saves them as PDF.
