@@ -75,3 +75,8 @@ compila.sh              Build script (swiftc, no Xcode project needed)
 ## Author
 
 Damian, **IU6CWS**, Cupello (JN72ib), Italy. 73!
+## Support
+If you find this software useful, you can support its open-source development with a voluntary tip (no goods or services are provided in exchange):
+
+[![Support IU6CWS on Ko-fi](https://shields.io)](https://ko-fi.com/iu6cws)
+
