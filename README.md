@@ -24,6 +24,10 @@ Log di Stazione ("station log" in Italian) shows your amateur radio QSOs laid ou
 
 ![Settings with QRZ.com source](docs/settings-qrz.png)
 
+## Download
+
+Get the ready-to-use app from [Releases](https://github.com/iu6cws/Ham-Radio-Station-Log/releases/latest): `LogDiStazione-2.0-macOS-arm64.zip` (Apple Silicon). Unzip, drag **Log di Stazione.app** into Applications and, the first time, right-click it → **Open** (the app is not notarized).
+
 ## Requirements
 
 - macOS 11 Big Sur or later. It was built for Apple Silicon and can also be built as a Universal binary.
