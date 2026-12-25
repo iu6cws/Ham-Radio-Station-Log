@@ -20,13 +20,14 @@ Log di Stazione ("station log" in Italian) shows your amateur radio QSOs laid ou
 - **Printing:** A4 landscape with no margins. You can print the current sheet, a range of sheets or everything shown, and save as PDF from the macOS print dialog.
 - **Filters:** date range, band, mode and callsign search.
 - **Appearance:** 20, 25 or 30 rows per sheet, handwritten or typewriter style, blue or black ink.
+- **☕ Buy me a Coffee** button (Ko-fi) in the toolbar.
 - **Native app:** Swift with AppKit, WebKit and SQLite. It needs no Python, no local server and no third-party dependencies.
 
 ![Settings with QRZ.com source](docs/settings-qrz.png)
 
 ## Download
 
-Get the ready-to-use app from [Releases](https://github.com/iu6cws/Ham-Radio-Station-Log/releases/latest): `LogDiStazione-2.0-macOS-arm64.zip` (Apple Silicon). Unzip, drag **Log di Stazione.app** into Applications and, the first time, right-click it → **Open** (the app is not notarized).
+Get the ready-to-use app from [Releases](https://github.com/iu6cws/Ham-Radio-Station-Log/releases/latest): `LogDiStazione-2.1-macOS-arm64.zip` (Apple Silicon). Unzip, drag **Log di Stazione.app** into Applications and, the first time, right-click it → **Open** (the app is not notarized).
 
 ## Requirements
 

@@ -26,6 +26,8 @@ input[type=date]{width:128px} #cerca{width:120px;text-transform:uppercase}
 button{cursor:pointer;background:#e6d5a8} button:hover{background:#f6e8c0}
 button.p{background:#b5473c;color:#fff;border-color:#7d2c24;font-weight:600} button.p:hover{background:#c9574b}
 .sp{flex:1}
+button.caffe{background:#FFDD00;color:#000;border-color:#FFDD00;border-radius:14px;font-weight:700;padding:4px 12px;white-space:nowrap} button.caffe:hover{background:#FFE94D}
+@media (max-width:1560px){.caffe .lungo{display:none}}
 #nav{display:flex;gap:4px;align-items:center}
 #nav input{width:58px;text-align:center}
 #stato{font-size:11px;color:#bfd6a0}
@@ -107,6 +109,7 @@ td.nt{font-size:calc(84mm / var(--righe))}
     <button id="succ" data-tt="succ" title="Foglio successivo (→)">▶</button><button id="ultimo" data-tt="ultimo" title="Ultimo foglio">⏭</button>
   </span>
   <select id="lingua" title="Lingua / Language"><option value="it">IT</option><option value="en">EN</option></select>
+  <button id="bCaffe" class="caffe" data-tt="caffeT" aria-label="Buy me a Coffee">☕ <span class="lungo">Buy me a </span>Coffee</button>
   <button id="bImp" data-t="imp">Impostazioni</button>
   <button id="bSta" class="p" data-t="stampa">Stampa…</button>
 </div>
@@ -150,7 +153,7 @@ const $=id=>document.getElementById(id);
 /* ---------------------------------------------------------------- lingue */
 const TXT={
 it:{app:"Log di Stazione",dal:"Dal",al:"al",banda:"Banda",modo:"Modo",tutte:"tutte",tutti:"tutti",cerca:"Nominativo…",
-  azzera:"Azzera",azzeraT:"Togli tutti i filtri",carico:"Carico il log…",primo:"Primo foglio",prec:"Foglio precedente (←)",
+  azzera:"Azzera",caffeT:"Sostieni lo sviluppo con un caffè su Ko-fi",azzeraT:"Togli tutti i filtri",carico:"Carico il log…",primo:"Primo foglio",prec:"Foglio precedente (←)",
   succ:"Foglio successivo (→)",ultimo:"Ultimo foglio",imp:"Impostazioni",stampa:"Stampa…",
   sTitolo:"Stampa registro",sQuesta:"Solo questo foglio",sDa:"Fogli da",sA:"a",sTutti:"Tutti i fogli mostrati",
   sBianco:"Sfondo bianco (non stampare il colore della carta)",
@@ -169,7 +172,7 @@ it:{app:"Log di Stazione",dal:"Dal",al:"al",banda:"Banda",modo:"Modo",tutte:"tut
   conta:(n,t)=>`${n} QSO`+(t?` su ${t}`:""),auto:"aggiornamento automatico",
   chiusa:"Non riesco a leggere il log.",chiusaOk:"App chiusa. Puoi chiudere questa finestra."},
 en:{app:"Station Log",dal:"From",al:"to",banda:"Band",modo:"Mode",tutte:"all",tutti:"all",cerca:"Callsign…",
-  azzera:"Reset",azzeraT:"Clear all filters",carico:"Loading log…",primo:"First sheet",prec:"Previous sheet (←)",
+  azzera:"Reset",caffeT:"Support development with a coffee on Ko-fi",azzeraT:"Clear all filters",carico:"Loading log…",primo:"First sheet",prec:"Previous sheet (←)",
   succ:"Next sheet (→)",ultimo:"Last sheet",imp:"Settings",stampa:"Print…",
   sTitolo:"Print log",sQuesta:"This sheet only",sDa:"Sheets from",sA:"to",sTutti:"All sheets shown",
   sBianco:"White background (don't print the paper colour)",
@@ -318,6 +321,7 @@ function vediFonte(){const q=$("iFonte").value==="qrz";$("rDb").style.display=$(
 $("iFonte").onchange=vediFonte;
 $("iVedi").onclick=()=>{$("iKey").type=$("iKey").type==="password"?"text":"password"};
 async function ricarica(){stato(T(info.fonte==="qrz"?"scaricoQRZ":"carico"));try{await api("ricarica")}catch(e){}carica(true)}
+$("bCaffe").onclick=()=>api("kofi");
 $("bImp").onclick=()=>{$("iFonte").value=cfg.fonte==="qrz"?"qrz":"mldx";$("iKey").value=cfg.qrzkey||"";$("iKey").type="password";vediFonte();$("iNom").value=cfg.nominativo||"";$("iOp").value=cfg.operatore||"";$("iQth").value=cfg.qth||"";$("iLoc").value=cfg.locatore||"";$("iDb").value=cfg.db||"";
   $("iLingua").value=lingua;$("iRighe").value=righe;$("iFont").value=pref.get("font","mano");$("iInk").value=pref.get("ink","blu");$("vImp").classList.add("on")};
 $("iSalva").onclick=async()=>{

@@ -575,6 +575,8 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMess
         return v
     }
 
+    @objc func apriKofi(_ v: Any?) { NSWorkspace.shared.open(paginaKofi) }
+
     func creaMenu() {
         let barra = NSMenu()
         let nome = "Log di Stazione"
@@ -584,6 +586,7 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMess
                  #selector(NSApplication.orderFrontStandardAboutPanel(_:))),
             .separator(),
             voce(t("Impostazioni…", "Settings…"), nil, ",", js: "$('bImp').click()"),
+            voce("☕ Buy me a Coffee…", #selector(apriKofi(_:))),
             .separator(),
             voce(t("Nascondi \(nome)", "Hide \(nome)"), #selector(NSApplication.hide(_:)), "h"),
             voce(t("Nascondi altre", "Hide Others"), #selector(NSApplication.hideOtherApplications(_:)), "h",
@@ -678,6 +681,9 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMess
         case "cfg":
             r = salvaCfg(dati)
             QRZ.shared.avvia()
+        case "kofi":
+            NSWorkspace.shared.open(paginaKofi)
+            r = ["ok": true]
         case "esci":
             r = ["ok": true]
             Task { @MainActor in
@@ -748,6 +754,11 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMess
         a.beginSheetModal(for: window) { _ in completionHandler() }
     }
 }
+
+// MARK: - Ko-fi
+
+/// Pagina "Buy me a Coffee" di IU6CWS (offerta volontaria).
+let paginaKofi = URL(string: "https://ko-fi.com/iu6cws")!
 
 // MARK: - Avvio
 
